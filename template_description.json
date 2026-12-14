@@ -1,0 +1,41 @@
+{
+  "Authors": [
+    "Avants BB",
+    "Tustison NJ"
+  ],
+  "BIDSVersion": "1.11.0",
+  "Curators": [
+    "Devenyi GA"
+  ],
+  "Identifier": "KirbyMultiModal",
+  "License": "CC-BY-4.0",
+  "Name": "ANTs' Kirby/MMRR Multi-Modal Brain Template",
+  "ReferencesAndLinks": [
+    "https://doi.org/10.6084/m9.figshare.915436.v2",
+    "https://doi.org/10.1016/j.neuroimage.2010.11.047",
+    "https://doi.org/10.1016/j.neuroimage.2014.05.044",
+    "https://doi.org/10.1016/j.neuroimage.2010.09.025",
+    "https://doi.org/10.1016/j.neuroimage.2009.09.062"
+  ],
+  "Species": "Homo sapiens",
+  "TemplateFlowVersion": "2.0.0",
+  "res": {
+    "1": {
+      "origin": [
+        -202.8000030517578,
+        -255.0,
+        0.0
+      ],
+      "shape": [
+        170,
+        256,
+        256
+      ],
+      "zooms": [
+        1.2000000476837158,
+        1.0,
+        1.0
+      ]
+    }
+  }
+}

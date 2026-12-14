@@ -1,0 +1,19 @@
+{
+  "participant_id": {
+    "Description": "The scan session identifier: sub- followed by the alphanumeric characters of source_id. The 42 KKI2009 sessions come from 21 healthy adult volunteers scanned twice in the Multi-Modal MRI Reproducibility Resource (MMRR / Kirby-21; Landman et al., 2011); the Figshare record does not release subject-pair mappings."
+  },
+  "source_id": {
+    "Description": "The scan identifier in the ANTs/ANTsR Brain Templates Figshare record and MMRR dataset."
+  },
+  "age": {
+    "Description": "The age of the participant at the time of scanning.",
+    "Units": "years"
+  },
+  "sex": {
+    "Description": "The sex of the participant.",
+    "Levels": {
+      "M": "male",
+      "F": "female"
+    }
+  }
+}

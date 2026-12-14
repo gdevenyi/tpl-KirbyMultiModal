@@ -1,0 +1,10 @@
+2.0.0 2026-12-14
+  - Initial TemplateFlow 2.0 (BIDS 1.11.0) curation from KirbyMultiModal.zip
+    (Avants & Tustison, 2018, https://doi.org/10.6084/m9.figshare.915436.v2).
+  - Reoriented all 20 curated NIfTI volumes from RPS to canonical RAS+ with
+    sform_code=5 and qform_code=5 (scripts/curate.py).
+  - Included T1w, desc-brain_T1w, T2w, PDw, FLAIR, three brain/registration masks,
+    two brain probability maps, six tissue priors, two 6-tissue dsegs (with verified
+    swapped labels 3=SGM, 4=WM), and two 136-label MICCAI 2012 dsegs (malf and jlf).
+  - Added LICENSE (CC-BY-4.0), README.md, template_description.json, and
+    tpl-KirbyMultiModal_participants.{tsv,json} (42 MMRR scan sessions).
